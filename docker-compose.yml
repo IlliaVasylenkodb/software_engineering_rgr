@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:17
+    container_name: fitlab-postgres
+    environment:
+      POSTGRES_USER: fit_admin
+      POSTGRES_PASSWORD: fit_password
+      POSTGRES_DB: fitlab_db
+    ports:
+      - "5433:5432"
